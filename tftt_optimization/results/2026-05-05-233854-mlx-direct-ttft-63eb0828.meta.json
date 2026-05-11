@@ -1,0 +1,42 @@
+{
+  "run_id": "2026-05-05-233854-mlx-direct-ttft-63eb0828",
+  "timestamp": "2026-05-06T03:38:54.030109+00:00",
+  "model": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "quantization": "4bit",
+  "hardware": {
+    "chip": "Apple M1",
+    "cpu_cores": 8,
+    "gpu_cores": null,
+    "neural_engine": null,
+    "memory_gb": 8.0,
+    "memory_bandwidth_if_known": null,
+    "os_version": "15.1.1",
+    "thermal_state": "Note: No thermal warning level has been recorded"
+  },
+  "software": {
+    "python_version": "3.14.2",
+    "mlx_version": "0.31.0",
+    "mlx_lm_version": "0.29.1",
+    "metal_version": "15.1.1",
+    "server_type": "direct_python_api",
+    "model_runner_commit": null,
+    "benchmark_commit": null
+  },
+  "benchmark_args": {
+    "command": "direct",
+    "model": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+    "workload": "real_chat",
+    "prompt_lengths": "128,512,2048,8192",
+    "runs": 5,
+    "output": null,
+    "run_id": null,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "cache_mode": "off",
+    "agentsim_root": "/Users/amahajan/src/mlx-tftt/agentsim",
+    "system_prompt_template": "job_interviewer_zero_shot_short",
+    "trust_remote_code": false,
+    "load_mode": "persistent",
+    "max_kv_size": null
+  }
+}

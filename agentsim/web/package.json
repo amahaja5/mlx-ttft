@@ -1,0 +1,23 @@
+{
+  "name": "agentsim-web",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "postinstall": "node -e \"const fs=require('fs'),p=require('path'),s=p.join('node_modules','onnxruntime-web','dist'),d=p.join('public','wasm');fs.mkdirSync(d,{recursive:true});for(const f of['ort-wasm-simd-threaded.asyncify.mjs','ort-wasm-simd-threaded.asyncify.wasm','ort-wasm-simd-threaded.jsep.mjs','ort-wasm-simd-threaded.jsep.wasm','ort-wasm-simd-threaded.mjs','ort-wasm-simd-threaded.wasm'])fs.copyFileSync(p.join(s,f),p.join(d,f));console.log('Copied ORT WASM files to public/wasm/')\""
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.0.1",
+    "kokoro-js": "^1.2.1",
+    "onnxruntime-web": "1.25.0-dev.20260327-722743c0e2",
+    "react": "18.2.0",
+    "react-dom": "18.2.0",
+    "react-markdown": "^10.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.0.0",
+    "vite": "5.0.0"
+  }
+}
